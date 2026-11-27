@@ -38,3 +38,5 @@ Evidence: see `reminder1.png` & `reminder2.png` in this repo.
 
 I keep my Claude Project (not renamed or deleted). This note and the AgentWeather
 brief are saved in its project knowledge, so future case studies are cheap to write.
+
+Claude Project: AI Engineer Portfolio, with instructions and 3 knowledge files (screenshot: ss.png).
